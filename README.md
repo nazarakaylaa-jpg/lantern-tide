@@ -1,5 +1,10 @@
 # LANTERN TIDE — The Dusk Angler's Ledger
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/nazarakaylaa-jpg/lantern-tide/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/nazarakaylaa-jpg/lantern-tide/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+
 An original fishing game that plays offline in a desktop browser from its
 own static files. You fish a lantern-lit lagoon at dusk: aim with the
 mouse, hold Space (or the mouse) to charge a cast, release to throw,
@@ -34,3 +39,7 @@ sound is procedural WebAudio.
 - `screenshots/` — real renders of the game (`shots.json` lists queries).
 
 MIT licensed; see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=n57c1zpm&utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200) · AI agents build software for cash rewards</sub>
